@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\controllers\\korisnikcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\controllers\\korisnikcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\data\\korisnikdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\data\\korisnikdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\dtos\\admindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\dtos\\admindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\dtos\\korisnikdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\dtos\\korisnikdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\models\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\models\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\models\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\models\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\dtos\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\dtos\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\dtos\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\dtos\\refreshtokenrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\services\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\services\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|c:\\users\\pajce\\source\\repos\\rentacar.api\\rentacar.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3887869-C998-44D8-B809-D9BD52607674}|RentACar.API\\RentACar.API.csproj|solutionrelative:rentacar.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RefreshTokenRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\DTOs\\RefreshTokenRequestDTO.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\DTOs\\RefreshTokenRequestDTO.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\DTOs\\RefreshTokenRequestDTO.cs",
+              "RelativeToolTip": "RentACar.API\\DTOs\\RefreshTokenRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T00:33:30.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TokenResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\DTOs\\TokenResponseDTO.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\DTOs\\TokenResponseDTO.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\DTOs\\TokenResponseDTO.cs",
+              "RelativeToolTip": "RentACar.API\\DTOs\\TokenResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T00:31:41.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminDTO.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\DTOs\\AdminDTO.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\DTOs\\AdminDTO.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\DTOs\\AdminDTO.cs",
+              "RelativeToolTip": "RentACar.API\\DTOs\\AdminDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T21:18:24.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KorisnikDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Data\\KorisnikDbContext.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\Data\\KorisnikDbContext.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Data\\KorisnikDbContext.cs",
+              "RelativeToolTip": "RentACar.API\\Data\\KorisnikDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:48:01.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KorisnikDTO.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\DTOs\\KorisnikDTO.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\DTOs\\KorisnikDTO.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\DTOs\\KorisnikDTO.cs",
+              "RelativeToolTip": "RentACar.API\\DTOs\\KorisnikDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T20:32:18.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MongoDBSettings.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Models\\MongoDBSettings.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\Models\\MongoDBSettings.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Models\\MongoDBSettings.cs",
+              "RelativeToolTip": "RentACar.API\\Models\\MongoDBSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T17:30:05.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MongoDBService.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Services\\MongoDBService.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\Services\\MongoDBService.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Services\\MongoDBService.cs",
+              "RelativeToolTip": "RentACar.API\\Services\\MongoDBService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAewCQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T17:16:23.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Korisnik.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Models\\Korisnik.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\Models\\Korisnik.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Models\\Korisnik.cs",
+              "RelativeToolTip": "RentACar.API\\Models\\Korisnik.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T17:00:22.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Program.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\Program.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Program.cs",
+              "RelativeToolTip": "RentACar.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T15:41:15.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\appsettings.json",
+              "RelativeDocumentMoniker": "RentACar.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\appsettings.json",
+              "RelativeToolTip": "RentACar.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-22T17:06:14.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KorisnikController.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Controllers\\KorisnikController.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\Controllers\\KorisnikController.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Controllers\\KorisnikController.cs",
+              "RelativeToolTip": "RentACar.API\\Controllers\\KorisnikController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T17:38:05.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "RentACar.API\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\pajce\\source\\repos\\RentACar.API\\RentACar.API\\Services\\AuthService.cs",
+              "RelativeToolTip": "RentACar.API\\Services\\AuthService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAA0wGEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T00:10:45.146Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
